@@ -1,7 +1,7 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
-* [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
-* [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
-* [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
+* [Ideas & Concept](https://github.com/xiaonanpols21/block-tech-v2/wiki/concept)
+* [Target Audience](https://github.com/xiaonanpols21/block-tech-v2/wiki/audience)
+* [Job Stories](https://github.com/xiaonanpols21/block-tech-v2/wiki/story)
+* [Requirements](https://github.com/xiaonanpols21/block-tech-v2/wiki/requirements)
+* [Design & Styling](https://github.com/xiaonanpols21/block-tech-v2/wiki/design)
+* [Interface](https://github.com/xiaonanpols21/block-tech-v2/wiki/interface)
