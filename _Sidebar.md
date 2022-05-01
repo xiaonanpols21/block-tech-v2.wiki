@@ -5,3 +5,7 @@
 * [Requirements](https://github.com/xiaonanpols21/block-tech-v2/wiki/requirements)
 * [Design & Styling](https://github.com/xiaonanpols21/block-tech-v2/wiki/design)
 * [Interface](https://github.com/xiaonanpols21/block-tech-v2/wiki/interface)
+
+## Configuration
+* [Version Control](https://github.com/xiaonanpols21/block-tech-v2/wiki/git)
+* [Local Dev Environment](https://github.com/xiaonanpols21/block-tech-v2/wiki/local)
