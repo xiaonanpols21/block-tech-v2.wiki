@@ -16,6 +16,8 @@ Toen ik begon met v1 had ik allemaal ideeën en wilde veel in de applicatie. Maa
 
 ![Design v3](https://github.com/xiaonanpols21/block-tech-v2/blob/main/img-wiki/design-v3.jpg)
 
+## Feedback
+
 Danny ging kijken naar mijn werk en gaf feedback. De recommendation pagina kan ik achterwegen laten en een profiel toevoegen waarbij de gebruiker dingen kan veranderen. Bijvoorbeeld het bewerken van zijn top 3 favorite kdramas. 
 
 
