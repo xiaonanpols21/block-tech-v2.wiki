@@ -13,3 +13,6 @@
 ## Server-side
 * [Templating engine](https://github.com/xiaonanpols21/block-tech-v2/wiki/templating)
 
+## Client-side
+* [Progressive Enhancement](https://github.com/xiaonanpols21/block-tech-v2/wiki/enhancement)
+
