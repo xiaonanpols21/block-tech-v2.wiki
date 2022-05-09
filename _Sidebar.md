@@ -10,6 +10,7 @@
 * [Version Control](https://github.com/xiaonanpols21/block-tech-v2/wiki/git)
 * [Local Dev Environment](https://github.com/xiaonanpols21/block-tech-v2/wiki/local)
 * [Linters and Standards](https://github.com/xiaonanpols21/block-tech-v2/wiki/linters)
+* [Deployment](https://github.com/xiaonanpols21/block-tech-v2/wiki/deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/xiaonanpols21/block-tech-v2/wiki/templating)
