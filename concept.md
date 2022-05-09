@@ -8,6 +8,7 @@ Mijn idee voor de matching applicatie is om kdrama kijkers met elkaar te connect
 - What features do other matching applications have?
 
 Methods that can be used for research:
+
 * https://cmdmethods.nl/cards/library/benchmark-creation
 * https://cmdmethods.nl/cards/library/best-good-and-bad-practices
 * https://cmdmethods.nl/cards/library/competitive-analysis
