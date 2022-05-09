@@ -10,9 +10,9 @@ Als je naar volgende gaat: File > Preferences > Color Theme, krijg je een lijstj
 
 ![theme](https://github.com/xiaonanpols21/block-tech-v2/blob/main/img-wiki/themes.png)
 
-Er is een (lijst)[https://dev.to/softwaredotcom/50-vs-code-themes-for-2020-45cc] met meerdere themes 
+Er is een [lijst](https://dev.to/softwaredotcom/50-vs-code-themes-for-2020-45cc) met meerdere themes 
 
-Ik heb (LaserWase)[https://marketplace.visualstudio.com/items?itemName=jaredkent.laserwave] gedownload. Ik heb deze geïnstalleerd om m’n VSC persoonlijker te maken. Het is roze omdat ik houd van roze. Het is nu eventjes wennen aan de kleuren.
+Ik heb [LaserWase](https://marketplace.visualstudio.com/items?itemName=jaredkent.laserwave) gedownload. Ik heb deze geïnstalleerd om m’n VSC persoonlijker te maken. Het is roze omdat ik houd van roze. Het is nu eventjes wennen aan de kleuren.
 
 *Settings*
 
@@ -24,7 +24,7 @@ Ook kan je instellingen aanpassen in de settings.json file. Ik doe dit liever ni
 
 *Extensions*
 
-Hier is een (lijst)[https://www.tabnine.com/blog/top-vscode-extensions/?utm_term=&utm_source=google.com&utm_medium=cpc&utm_campaign=14293437790&utm_content=&gclid=CjwKCAjw9-KTBhBcEiwAr19igywtUawTvfr1lu9piTt_BmhIwhby4HlbNy8EoB3r6JCTtXufzehyhRoCTRAQAvD_BwE] van plugins
+Hier is een [lijst](https://www.tabnine.com/blog/top-vscode-extensions/?utm_term=&utm_source=google.com&utm_medium=cpc&utm_campaign=14293437790&utm_content=&gclid=CjwKCAjw9-KTBhBcEiwAr19igywtUawTvfr1lu9piTt_BmhIwhby4HlbNy8EoB3r6JCTtXufzehyhRoCTRAQAvD_BwE) van plugins
 
 - Tabnine
     - Om sneller te typen
