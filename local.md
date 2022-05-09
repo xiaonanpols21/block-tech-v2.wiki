@@ -6,6 +6,8 @@ Ik gebruik nu Visual Studio Code. Ik heb ooit Sublime Tekst gebruikt en Brackets
 
 **What themes and fonts are you using and why?**
 
+Ik gebruik LaserWave theme en gebruik het default font van de theme. Ik gebruik deze theme omdat het de kleur roze is. Vind ik leuk. 
+
 **Do you use any specific extensions that you find handy?**
 
 Live Server en Live Sass Compiler. Met de Live Server kan je gemakkelijk snel naar de resultaten kijken. Met Live Sass Compiler kan ik Sass gebruiken i.p.v Css.  
