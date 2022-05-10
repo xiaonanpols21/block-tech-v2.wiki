@@ -10,7 +10,7 @@ Ik heb verschillende dingen geprobeerd met het logo voordat ik op het eindresult
 
 ![Logo process](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/logo-process.jpg)
 
-Het logo
+## Het logo
 
 ![Logo](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img/logo.svg)
 
