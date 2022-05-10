@@ -41,15 +41,15 @@ Ik heb prettier geïnstalleerd om mijn code netjes te maken. Wanneer ik de short
 
 ### Configurations
 
-*Sass*
+**Sass**
 
 Door mijn korte stage heb ik leren werken met Sass. Ik vind het een hele handige tool om te gebruiken. Ik wist niet of we dit mochten gebruiken voor project, waardoor ik standaard CSS gebruikte. Wat ik handig vind van sass is mixin en include funties. Ik zal met mijn volgende projecten Sass gaan gebruiken.
 
-*SVGO*
+**SVGO**
 
 Met svg optimalization worden de bestanden verkleint zonder dat het plaatje wordt aangepast. 
 
-*Gulp*
+**Gulp**
 
 - Automatisering - gulp is een toolkit waarmee u pijnlijke of tijdrovende taken in uw ontwikkelingsworkflow kunt automatiseren.
 - Platformonafhankelijk - Integraties zijn ingebouwd in alle belangrijke IDE's en mensen gebruiken gulp met PHP, .NET, Node.js, Java en andere platforms.
