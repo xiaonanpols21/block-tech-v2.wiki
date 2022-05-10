@@ -18,4 +18,4 @@ De font die ik heb gekozen is [Poppins](https://fonts.google.com/specimen/Poppin
 
 Voor het design heb ik een Style guide gemaakt.
 
-![Styleguide](https://github.com/xiaonanpols21/block-tech-v2/blob/main/img-wiki/styleguide.jpg)
+![Styleguide](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/styleguide.jpg)
