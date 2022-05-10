@@ -4,11 +4,11 @@ Ik heb inspiratie opgezocht op Pinterest. zie [mijn blok tech bord](https://nl.p
 
 De kleuren die ik heb gekozen zijn: 
 
-![Kleurenpallet](https://github.com/xiaonanpols21/block-tech-v2/blob/main/img-wiki/kleurenpallet.jpeg)
+![Kleurenpallet](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/kleurenpallet.jpeg)
 
 Ik heb verschillende dingen geprobeerd met het logo voordat ik op het eindresultaat kwam. 
 
-![Logo process](https://github.com/xiaonanpols21/block-tech-v2/blob/main/img-wiki/logo-process.jpg)
+![Logo process](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/logo-process.jpg)
 
 Het logo
 
