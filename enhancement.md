@@ -19,7 +19,7 @@ Facebook: mag ik ww opslaan?
 
 ## My progressive enhancement
 
-![My enhancement](https://github.com/xiaonanpols21/block-tech-v2/blob/main/img-wiki/enhancement.jpg)
+![My enhancement](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/enhancement.jpg)
 
 1. Met de people waar je een match mee bent had ik bedacht om het te doen in een card slider. Je hebt knopjes om te navigeren met een scrollsnap. Als dat er niet is, kan je gewoon normaal sliden zonder de knopjes. En als dat er niet is, dan worden de mensen van boven naar beneden getoond. 
 2. Met een recommendation list worden de eerste kdrama’s gezien op basis van wat je allemaal hebt toegevoegd. Dan kan je ook nog filteren. En anders worden zij gezien op alfabet of top 100 als dat kan. 
