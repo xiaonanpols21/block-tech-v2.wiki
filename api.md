@@ -1,8 +1,6 @@
 # API's
 
-## Write about what client or third party you researched and why you used specific API's for your feature.
-
-**What web API's did you find that could be implemented in your project?**
+## What web API's did you find that could be implemented in your project?
 
 Ik heb de volgende Client API’s onderzocht:
 
@@ -24,7 +22,7 @@ Ik heb de volgende Client API’s onderzocht:
 - [Window control overlay](https://developer.mozilla.org/en-US/docs/Web/API/Window_Controls_Overlay_API)
 - [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
 
-**What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?**
+## What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?
 
 - [Geolocation](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_APIhttps://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API/Using_the_Geolocation_API#examples)
 - [Page visibility](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API)
@@ -37,7 +35,7 @@ Coockies zodat gebruikers keuze gebruikt kunnen worden voor dergelijke maar ik w
 
 * Did the API hav exactly the data you were looking for or did you need to combine multiple API calls?
 
-**How does the web API work?**
+## How does the web API work?
 
 Web API’s zitten tussen applicatie en de server. De client start een API aanroep. Dan weet de applicatie dat hij iets moet doen. Dat doet hij met een API. Het aanroepen van een API is een request. 
 
@@ -45,7 +43,7 @@ Geolocation: De gebruiker komt op de site en er komt een pop-up of de API de loc
 
 Page visibility: De API weet wanneer de gebruiker op de pagina is of niet. Als de gebruiker dat niet is, zal de titel van de pagina veranderen. 
 
-* If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
+## If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
 
 # Bronnen
 
