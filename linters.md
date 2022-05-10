@@ -29,6 +29,10 @@
 - een aanvulling op mooie printers zoals Prettier
 - heeft een groeiende community en wordt gebruikt door Google, GitHub en WordPress
 
+Ik heb Ejslint gedownload en heb mijn Ejs bestanden gecheckt en had geen errors. Ik kies voor Ejslint omdat ik nog geen ervaring heb met EJS waardoor de error check mij kan helpen. Ook heb ik ESlint gedownload. Door de error check kan het mij helpen wanneer ik mijn opdracht ga inleveren. Ik had de volgende errors tot nu toe (10-5-22) kunnen checken:
+
+![eslint error 1](https://github.com/xiaonanpols21/block-tech-v2/blob/main/img-wiki/eslint-error-1.png)
+
 **What formatters did you research and why did you chose a specific formatter to install into your project?**
 
 *Prettier*
@@ -46,7 +50,9 @@ Ik heb Prettier gedownload en toegevoegd aan elk bestand op 9-5-22. Ik heb voor 
 
 Linters gebruik ik met NPM en formatter gebruik ik met een extension via VSC.
 
-* How did you configure the linters and what rules are you using?
+**How did you configure the linters and what rules are you using?**
+
+In mijn eslintrc.json heb ik toegevoegd dat hij geen errors moet geven wanneer ik ps5js gebruik. 
 
 # Bronnen
 
