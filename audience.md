@@ -4,7 +4,7 @@ Mijn doelgroep zijn meiden tussen de 18 en 24 jaar oud die houden van Koreaanse 
 
 ## Statestieken
 
-![Popularity of kdrama 2021](https://github.com/xiaonanpols21/block-tech-v2/blob/main/img-wiki/statestiek-1.png)
+![Popularity of kdrama 2021](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/statestiek-1.png)
 
 Ik heb zelf geen idee wat deze grafiek nou precies inhoudt. Maar het gaat de goede kant op. Hier is een age group van 15 – 59 years old
  
