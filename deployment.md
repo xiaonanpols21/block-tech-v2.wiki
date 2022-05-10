@@ -8,7 +8,7 @@
 
 Als je naar volgende gaat: File > Preferences > Color Theme, krijg je een lijstje van standaard thema’s die je kan kiezen. 
 
-![theme](https://github.com/xiaonanpols21/block-tech-v2/blob/main/img-wiki/themes.png)
+![theme](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/themes.png)
 
 Er is een [lijst](https://dev.to/softwaredotcom/50-vs-code-themes-for-2020-45cc) met meerdere themes 
 
