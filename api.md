@@ -45,10 +45,8 @@ Geolocation: De gebruiker komt op de site en er komt een pop-up of de API de loc
 
 Page visibility: De API weet wanneer de gebruiker op de pagina is of niet. Als de gebruiker dat niet is, zal de titel van de pagina veranderen. 
 
-If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
+* If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
 
 # Bronnen
 
 1. https://developer.mozilla.org/en-US/docs/Web/API
-
-* If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
