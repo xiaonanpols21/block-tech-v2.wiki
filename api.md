@@ -77,6 +77,8 @@ const searchURL = BASE_URL + '/search/tv?'+API_KEY;
 
 Door het begrijpen hoe TMDB werkt heb ik 2 You-Tube video’s gekeken. [Steve Griffith](https://www.youtube.com/watch?v=bpHtxx_wmqw&list=PLXyo-7ps7RUG9an-ko_ktfMDWSaTwlYQD&index=5&t=5s&ab_channel=SteveGriffith-Prof3ssorSt3v3) en [Asish George Tech](https://www.youtube.com/watch?v=9Bvt6BFf6_U&list=PLXyo-7ps7RUG9an-ko_ktfMDWSaTwlYQD&index=6&t=234s&ab_channel=AsishGeorgeTech). Door Asiash George zijn video heb ik kunnen zien dat wat ik wil kan met TMDB waardoor ik het volgende heb kunnen maken: 
 
+![TMDB tutorial](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/tmdb-api.png)
+
 # Bronnen
 
 1. https://developer.mozilla.org/en-US/docs/Web/API
