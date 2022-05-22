@@ -79,7 +79,3 @@ Door het begrijpen hoe TMDB werkt heb ik 2 You-Tube video’s gekeken. [Steve Gr
 
 ![TMDB tutorial](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/tmdb-api.png)
 
-# Bronnen
-
-1. https://developer.mozilla.org/en-US/docs/Web/API
-
