@@ -53,10 +53,3 @@ Linters gebruik ik met NPM en formatter gebruik ik met een extension via VSC.
 
 In mijn eslintrc.json heb ik toegevoegd dat hij geen errors moet geven wanneer ik ps5js gebruik. 
 
-# Bronnen
-
-1. https://www.npmjs.com/package/ejs-lint
-2. https://eslint-org.translate.goog/?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp
-3. https://stylelint.io
-4. https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
-5. https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify
