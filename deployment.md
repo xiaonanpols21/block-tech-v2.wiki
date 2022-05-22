@@ -60,7 +60,7 @@ Met svg optimalization worden de bestanden verkleint zonder dat het plaatje word
 
 - Theme: Download theme on Google, open hem en hij wordt automatisch geopend in VSC en dan kan je hem aanklikken om toe te passen. 
 - Prettier: Extention downloaden in VSC en dan bij elke file Comand Shift P in typen en dan Format Document selecteren. Dan gaat hij laden en wordt je file netjes gemaakt. 
-- Todo highlight
+- Todo highlight: Download plugin en schrijf bij een comment: TODO of MIXME. Allen bij deze worden krijg je een highlight.
 - Sass: Om sass te kunnen gebruiken moet je sass compiler plugin downloaden, dan van je .css en sass file maken en dan in je main.sass file alles importeren van andere files. 
 - EJS lint: npm install ejslinst en dan kan je ejslint met naam van file erachter typen om te checken voor errrors in je terminol. 
 
