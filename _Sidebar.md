@@ -22,3 +22,4 @@
 ## Metadata
 * [Feedback](https://github.com/xiaonanpols21/block-tech-v2/wiki/feedback)
 * [Process](https://github.com/xiaonanpols21/block-tech-v2/wiki/process)
+* [Resources](https://github.com/xiaonanpols21/block-tech-v2/wiki/resources)
