@@ -8,7 +8,7 @@ Ik gebruik branches wanneer ik grote aanpassingen maak. Ik heb 2 branches.
 
 Ik schrijf zo kort mogelijk mijn commit berichten.
 
-## When do you commit?\*\*
+## When do you commit?
 
 Ik commit wanneer ik grote aanpassingen of kleine aanpassingen heb gedaan in mijn code.
 
@@ -24,8 +24,6 @@ In week 2 gebruik ik volgende commando’s:
 ## Do you use a GUI or the version control build into your code editor?
 
 Ik gebruik de GUI versie. In leerjaar 1 kreeg ik dit aangeraden en tot nu toe gebruik ik het nogsteeds.
-
-## Did you encouter any problems while setting up GitHub?
 
 ## Are you using SSH or personal access token?
 
