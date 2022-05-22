@@ -1,7 +1,5 @@
 # Feedback
 
-This page can be used to document feedback your received from teachers or students.
-
 ## [Job story](https://github.com/xiaonanpols21/block-tech-v2/wiki/story)
 
 Robbert vond het goede Job stories. Alleen op de job story 1 had hij feedback. Ik had eerst de oplossing al in de tekst geschreven. ‘Inloggen’. Ik had de zin aangepast.
