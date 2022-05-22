@@ -16,10 +16,10 @@ Toen ik begon met v1 had ik allemaal ideeën en wilde veel in de applicatie. Maa
 
 ![Design v3](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/design-v3.jpg)
 
-Danny ging kijken naar mijn werk en gaf feedback. De recommendation pagina kan ik achterwegen laten en een profiel toevoegen waarbij de gebruiker dingen kan veranderen. Bijvoorbeeld het bewerken van zijn top 3 favorite kdramas. 
+Door [feedback](https://github.com/xiaonanpols21/block-tech-v2/wiki/feedback) van Danny heb ik het design gemaakt als aanpassing. 
 
 ## Design v4
 
 ![Design v4](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/design-v4.jpg)
 
-In 3e week met front-end les liet ik mijn design zien aan een student assistente. Hij zei dat mijn design te uitgebreid was. Want ik heb het toevoegen van kdramas in een form zitten wat al 2 features zou zijn. Met zijn feedback heb ik mijn design aangepast. Nu heb ik dat het toevoegen van kdramas en het verwijderen van kdramas mijn hoofdfunctie zal zijn. Als toevoeging (als ik tijd over heb) kan je meer info over jezelf toevoegen en veranderen. Met die informatie kan je dan gematcht worden met andere mensen. 
+Door de [feedback](https://github.com/xiaonanpols21/block-tech-v2/wiki/feedback) van student assistente heb ik dat het toevoegen van kdramas en het verwijderen van kdramas mijn hoofdfunctie zal zijn. Als toevoeging (als ik tijd over heb) kan je meer info over jezelf toevoegen en veranderen. Met die informatie kan je dan gematcht worden met andere mensen. 
