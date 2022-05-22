@@ -25,13 +25,5 @@ Je hoeft weinig aan te passen aan de HTML om er mee te kunnen werken.
 
 ## What additional features / plugins did you configure?
 
-## Bronnen
+**Note: Voor uitgebreid onderzoek, mail naar: [Xiao Nan](xiao.nan.pols@hva.nl)**
 
-1. https://stackshare.io/pug
-2. https://github.com/pugjs/pug
-3. https://stackshare.io/haml
-4. https://www.npmjs.com/package/haml
-5. https://github.com/tj/haml.js
-6. https://github.com/mde/ejs
-7. https://stackshare.io/ejs
-8. https://www.npmjs.com/package/ejs
