@@ -19,3 +19,5 @@
 * [Progressive Enhancement](https://github.com/xiaonanpols21/block-tech-v2/wiki/enhancement)
 * [API's research](https://github.com/xiaonanpols21/block-tech-v2/wiki/api)
 
+## Metadata
+* [Feedback](https://github.com/xiaonanpols21/block-tech-v2/wiki/feedback)
