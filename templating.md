@@ -33,5 +33,5 @@ Je hoeft weinig aan te passen aan de HTML om er mee te kunnen werken.
 4. https://www.npmjs.com/package/haml
 5. https://github.com/tj/haml.js
 6. https://github.com/mde/ejs
-7. ttps://stackshare.io/ejs
+7. https://stackshare.io/ejs
 8. https://www.npmjs.com/package/ejs
