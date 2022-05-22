@@ -25,5 +25,5 @@ Je hoeft weinig aan te passen aan de HTML om er mee te kunnen werken.
 
 ## What additional features / plugins did you configure?
 
-**Note: Voor uitgebreid onderzoek, mail naar: [Xiao Nan](xiao.nan.pols@hva.nl)**
+**Note: Voor uitgebreid onderzoek, mail naar: xiao.nan.pols@hva.nl
 
