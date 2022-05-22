@@ -1,0 +1,36 @@
+# Resources
+
+**Note: Op de pagina's zelf staan er ook nog aantal bronnen**
+
+## [Target Audience](https://github.com/xiaonanpols21/block-tech-v2/wiki/audience)
+
+1. https://www.adroll.com/blog/customer-corner-identifying-and-converting-target-audiences
+2. https://blog.rakutenadvertising.com/marketing-strategies/engaging-audiences-rakuten-viki/
+3. https://expandedramblings.com/index.php/viki-statistics-and-facts/
+4. https://www.statista.com/statistics/999239/south-korea-korean-drama-popularity-worldwide/
+5. https://www.sociomix.com/diaries/entertainment/why-watching-korean-dramas-are-such-a-trend-right-now/1627102570
+6. https://www.reddit.com/r/KDRAMA/comments/iojiab/drama_age_statistics_ft_mdl/
+7. https://www.statista.com/statistics/1136285/viewers-of-korean-tv-and-movies-worldwide/
+8. https://annyeongoppa.com/2019/02/18/5-crazy-habits-of-k-drama-binge-watchers/
+9. https://www.cosmo.ph/entertainment/k-drama-fans-habits-a4575-20201228
+10. https://www.idiva.com/entertainment/tv/habits-of-a-korean-drama-fan/18021737
+11. https://mydramalist.com/about
+
+## [Linters](https://github.com/xiaonanpols21/block-tech-v2/wiki/linters)
+
+1. https://www.npmjs.com/package/ejs-lint
+2. https://eslint-org.translate.goog/?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp
+3. https://stylelint.io
+4. https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+5. https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify
+
+## [Templating](https://github.com/xiaonanpols21/block-tech-v2/wiki/templating)
+
+1. https://stackshare.io/pug
+2. https://github.com/pugjs/pug
+3. https://stackshare.io/haml
+4. https://www.npmjs.com/package/haml
+5. https://github.com/tj/haml.js
+6. https://github.com/mde/ejs
+7. https://stackshare.io/ejs
+8. https://www.npmjs.com/package/ejs
