@@ -25,5 +25,9 @@ Je hoeft weinig aan te passen aan de HTML om er mee te kunnen werken.
 
 ## What additional features / plugins did you configure?
 
+Wanneer je EJS hebt geconnect kan je het gebruiken. Maar dan blijft de tekst wit omdat VSC niet standaard een kleur heeft toegevoegd aan EJS. Daarvoor heb ik de plugin EJS Language support gebruikt.
+
+In de eerste weken van project had ik een error en ik appte mijn neef van wat is dit maar hij kwam er ook niet uit. En toen keek ik nog even goed in mijn code en zag dat ik <$ schreef en niet <%, het was ook rood gekleurd maar ik dacht zal wel. 
+
 **Note: Voor uitgebreid onderzoek, mail naar: xiao.nan.pols@hva.nl
 
