@@ -20,6 +20,7 @@
 ## Client-side
 * [Progressive Enhancement](https://github.com/xiaonanpols21/block-tech-v2/wiki/enhancement)
 * [API's research](https://github.com/xiaonanpols21/block-tech-v2/wiki/api)
+* [Client-side Component](https://github.com/xiaonanpols21/block-tech-v2/wiki/component)
 
 ## Metadata
 * [Feedback](https://github.com/xiaonanpols21/block-tech-v2/wiki/feedback)
