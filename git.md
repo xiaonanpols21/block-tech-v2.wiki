@@ -25,6 +25,8 @@ In week 2 gebruik ik volgende commando’s:
 
 Ik gebruik de GUI versie. In leerjaar 1 kreeg ik dit aangeraden en tot nu toe gebruik ik het nogsteeds.
 
+![github](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/wiki-git-1.png)
+
 ## Are you using SSH or personal access token?
 
 Ik kan ook pushen via de terminol naar Github. Eerst kon ik dit niet. Maar door Robbert kan ik dit nu wel.
