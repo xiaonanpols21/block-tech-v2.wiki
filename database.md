@@ -1,13 +1,14 @@
 # Database Structure
 
 ## What data types are you using based on your input fields?
-•	Get
-•	Post
-•	Use
-•	Set
-•	Render
-•	Status
-•	Listen
+
+* Get
+* Post
+* Use
+* Set
+* Render
+* Status
+* Listen
 
 ## How did you structure your database (datamodel)?
 ## What does the document structure look like in MongoDB?
