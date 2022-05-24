@@ -4,9 +4,13 @@
 
 Ik gebruik nu Visual Studio Code. Ik heb ooit Sublime Tekst gebruikt en Brackets. Ik houd mij vast aan VSC omdat school mij dat had aangeraden. Ik ben het nu gewend. Ook kan je makkelijk extensions downloaden. En wanneer ik een tutorial op YT zoek gebruiken de meeste VSC.
 
+![vsc](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/wiki-local-1.png)
+
 ## What themes and fonts are you using and why?
 
 Ik gebruik [LaserWave](https://marketplace.visualstudio.com/items?itemName=jaredkent.laserwave) theme en gebruik het default font van de theme. Ik gebruik deze theme omdat het de kleur roze is. Vind ik leuk. 
+
+![laserwave](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/wiki-local-2.png)
 
 ## Do you use any specific extensions that you find handy?
 
