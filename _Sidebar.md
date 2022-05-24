@@ -14,6 +14,7 @@
 
 ## Server-side
 * [Templating engine](https://github.com/xiaonanpols21/block-tech-v2/wiki/templating)
+* [Application structure](https://github.com/xiaonanpols21/block-tech-v2/wiki/structure)
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/xiaonanpols21/block-tech-v2/wiki/enhancement)
