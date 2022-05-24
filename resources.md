@@ -45,3 +45,15 @@
 6. .header-detail ~ regel 343 https://aminoapps.com/c/k-drama/page/blog/the-hymn-of-death-17-review/j0Wh_KuVGPaM4W31Z1MDK8mLWW48dw2
 7. .header-detail ~ regel 346 https://webdevetc.com/blog/how-to-add-a-gradient-overlay-to-a-background-image-using-just-css-and-html/
 8. @media (min-width: 576px) ~ regel 489 https://getbootstrap.com/docs/5.0/layout/breakpoints/ */
+
+## JS
+
+1. detail.js, mylist.js, profile.js https://www.youtube.com/watch?v=9Bvt6BFf6_U&list=PLXyo-7ps7RUG9an-ko_ktfMDWSaTwlYQD&index=6&t=357s&ab_channel=AsishGeorgeTech
+2. visibility.js https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API
+3. visibility.js https://stackoverflow.com/questions/260857/changing-website-favicon-dynamically
+4. visibility.js https://www.dreamstime.com/isolated-cute-sad-cat-emoji-vector-illustration-image225028210
+
+## EJS
+1. detail.ejs, header.ejs https://stackoverflow.com/questions/1026069/how-do-i-make-the-first-letter-of-a-string-uppercase-in-javascript
+2. index.ejs https://www.w3schools.com/css/css_dropdowns.asp
+3. head.ejs https://fonts.google.com/specimen/Poppins?query=popp -->
