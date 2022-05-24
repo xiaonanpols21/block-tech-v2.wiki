@@ -38,3 +38,10 @@
 ## CSS
 
 1. .visually-hidden ~ regel 37 https://www.a11yproject.com/posts/how-to-hide-content/#:~:text=visually%2Dhidden%20class%20is%20applied,focus%20indicator%20had%20gone%20to.
+2. .header ~ regel 55 https://aminoapps.com/c/k-drama/page/blog/the-hymn-of-death-17-review/j0Wh_KuVGPaM4W31Z1MDK8mLWW48dw2
+3. .header ~ regel 57 https://webdevetc.com/blog/how-to-add-a-gradient-overlay-to-a-background-image-using-just-css-and-html/
+4. header ul li::after, .main-detail ul li::after ~ regel 89  https://markheath.net/post/css-comma-separated-list
+5. .ch-member ~ regel 102 https://www.w3schools.com/css/css_dropdowns.asp
+6. .header-detail ~ regel 343 https://aminoapps.com/c/k-drama/page/blog/the-hymn-of-death-17-review/j0Wh_KuVGPaM4W31Z1MDK8mLWW48dw2
+7. .header-detail ~ regel 346 https://webdevetc.com/blog/how-to-add-a-gradient-overlay-to-a-background-image-using-just-css-and-html/
+8. @media (min-width: 576px) ~ regel 489 https://getbootstrap.com/docs/5.0/layout/breakpoints/ */
