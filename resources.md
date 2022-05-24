@@ -34,3 +34,7 @@
 6. https://github.com/mde/ejs
 7. https://stackshare.io/ejs
 8. https://www.npmjs.com/package/ejs
+
+## CSS
+
+1. .visually-hidden ~ regel 37 https://www.a11yproject.com/posts/how-to-hide-content/#:~:text=visually%2Dhidden%20class%20is%20applied,focus%20indicator%20had%20gone%20to.
