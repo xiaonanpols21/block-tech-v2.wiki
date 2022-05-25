@@ -2,68 +2,38 @@
 
 ## What deployment services did you look at how did you decide what deployment service to use?
 
-### Themes
+**Heroku**
+Heroku is a container-based cloud Platform as a Service (PaaS). Developers use Heroku to deploy, manage, and scale modern apps. The platform is elegant, flexible, and easy to use, offering developers the simplest path to getting their apps to market.
+	
+Voordelen van Heroku
+•	Allows the developer to focus on code instead of infrastructure
+•	Enhance the productivity of cloud app development team
+•	Offers single billing for all projects broken down by team
 
-Als je naar volgende gaat: File > Preferences > Color Theme, krijg je een lijstje van standaard thema’s die je kan kiezen. 
+**Digital ocean**
+DigitalOcean is a cloud computing vendor that offers an Infrastructure as a Service (IaaS) platform for software developers. DigitalOcean is very popular with open source developers and competes with Amazon Web Services (AWS) and Google Compute Engine.
 
-![theme](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/themes.png)
+Voordelen van Digital ocean
+•	llows you to create multiple server instances using the same account
+•	Offers great performing servers
+•	Easy to set up and provides support of various operating systems
 
-Er is een [lijst](https://dev.to/softwaredotcom/50-vs-code-themes-for-2020-45cc) met meerdere themes 
+**Vercel**
+Vercel is a platform for frontend frameworks and static sites, built to integrate with your headless content, commerce, or database.
 
-Ik heb [LaserWase](https://marketplace.visualstudio.com/items?itemName=jaredkent.laserwave) gedownload. Ik heb deze geïnstalleerd om m’n VSC persoonlijker te maken. Het is roze omdat ik houd van roze. Het is nu eventjes wennen aan de kleuren.
+Voordelen van Vercel
+They provide a frictionless developer experience to take care of the hard things: deploying instantly, scaling automatically, and serving personalized content around the globe.
 
-### Settings
-
-Om VSC (de code editor die ik gebruik) nog efficiënt te maken voor jezelf, kan je instellingen aanpassen bij File > Preferences > Settings. 
-
-Ik had ooit een keer ingesteld dat ik niet verwezen wilde worden naar MDN wanneer ik over een functie hoverde. Want ik werd er gek van.
-
-Ook kan je instellingen aanpassen in de settings.json file. Ik doe dit liever niet omdat ik dan bang ben dat ik het alleen maar verkloot i.p.v verbeter. 
-
-### Extensions
-
-Hier is een [lijst](https://www.tabnine.com/blog/top-vscode-extensions/?utm_term=&utm_source=google.com&utm_medium=cpc&utm_campaign=14293437790&utm_content=&gclid=CjwKCAjw9-KTBhBcEiwAr19igywtUawTvfr1lu9piTt_BmhIwhby4HlbNy8EoB3r6JCTtXufzehyhRoCTRAQAvD_BwE) van plugins
-
-- Tabnine
-    - Om sneller te typen
-- CSS Peek
-    - Je kan naar een css class gaan als je in je html bestand zit
-- Material icon theme
-    - Iconen toevoegen aan je bestanden
-- Git history
-    - Je kan je commits zien
-- Prettier
-    - Voor linting en formatting
-- Todo highlight
-    - Het hightlight je tekst met een velle kleur
-
-Ik heb prettier geïnstalleerd om mijn code netjes te maken. Wanneer ik de shortcode intypte zag ik weinig verschil komen in m’n ejs en css files. Ik ben zelf al van netjes. 
-
-### Configurations
-
-**Sass**
-
-Door mijn korte stage heb ik leren werken met Sass. Ik vind het een hele handige tool om te gebruiken. Ik wist niet of we dit mochten gebruiken voor project, waardoor ik standaard CSS gebruikte. Wat ik handig vind van sass is mixin en include funties. Ik zal met mijn volgende projecten Sass gaan gebruiken.
-
-**SVGO**
-
-Met svg optimalization worden de bestanden verkleint zonder dat het plaatje wordt aangepast. 
-
-**Gulp**
-
-- Automatisering - gulp is een toolkit waarmee u pijnlijke of tijdrovende taken in uw ontwikkelingsworkflow kunt automatiseren.
-- Platformonafhankelijk - Integraties zijn ingebouwd in alle belangrijke IDE's en mensen gebruiken gulp met PHP, .NET, Node.js, Java en andere platforms.
-- Sterk ecosysteem - Gebruik npm-modules om alles te doen wat u maar wilt + meer dan 2000 beheerde plug-ins voor streaming bestandstransformaties
-- Eenvoudig - Door slechts een minimaal API-oppervlak te bieden, is slikken gemakkelijk te leren en eenvoudig te gebruiken
+**Mijn keuze**
+Ik kies voor Heroku omdat 
 
 ## What did you need to set-up or configurate to get your web app up and running?
 
-- Theme: Download theme on Google, open hem en hij wordt automatisch geopend in VSC en dan kan je hem aanklikken om toe te passen. 
-- Prettier: Extention downloaden in VSC en dan bij elke file Comand Shift P in typen en dan Format Document selecteren. Dan gaat hij laden en wordt je file netjes gemaakt. 
-- Todo highlight: Download plugin en schrijf bij een comment: TODO of MIXME. Allen bij deze worden krijg je een highlight.
-- Sass: Om sass te kunnen gebruiken moet je sass compiler plugin downloaden, dan van je .css en sass file maken en dan in je main.sass file alles importeren van andere files. 
-- EJS lint: npm install ejslinst en dan kan je ejslint met naam van file erachter typen om te checken voor errrors in je terminol. 
+Voor Heroku moet je eerst als gebruikelijk een account aanmaken, daarna moet je een app toevoegen om te beginnen. Dan moet je Authenticator downloaden om inloggen te versterken. Heroku CLI moet ook nog geïnstalleerd worden. Dan als je een app heb toegevoegd, kan je hem koppelen met Github. Dat kan niet meer met de visuele knop. Het moet via de [terminol.](https://stackoverflow.com/questions/71892543/heroku-and-github-items-could-not-be-retrieved-internal-server-error/71895325#71895325)
+
+Dan kan je je Github bestand via de terminol pushen naar heroku. Dat doe je met: git push heroku main. Dan kan je de app starten. Dan opent hij een nieuw tablad en krijg je hetzelfde als wat je ziet in de browser toen je het nog met localhost deed. 
+
 
 ## What errors / problems did you encouter when deploying?
 
-Het was eventjes kijken hoe ik EJs lint moest gebruiken maar het is gelukt. Robbert had ook geholpen. Voor de rest had ik geen errors. 
+Ik kreeg 2 keer error. De eerste keer toen kreeg ik error omdat de port niet goed meer was. Het was geen 3000 meer. Dus daarvoor moest er iets aangepast worden in de code. 2e error was dat de wachtwoorden van de .env file er niet meer waren dus die moest ik zelf nog toevoegen. 
