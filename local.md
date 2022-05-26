@@ -62,12 +62,12 @@ Met svg optimalization worden de bestanden verkleint zonder dat het plaatje word
 - Sterk ecosysteem - Gebruik npm-modules om alles te doen wat u maar wilt + meer dan 2000 beheerde plug-ins voor streaming bestandstransformaties
 - Eenvoudig - Door slechts een minimaal API-oppervlak te bieden, is slikken gemakkelijk te leren en eenvoudig te gebruiken
 
+Ik heb Gulp geinstalleerd en proberen te fixen. Maar het lukte niet. Dus ik had het weer verwijdert. 
 
 ## Do you have any custom dotfiles?
 
 * .gitignore 
 * .eslintrc.json
-
 
 ## Did you change your CLI (shell), change your prompt, create aliases?
 
