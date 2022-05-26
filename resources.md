@@ -60,6 +60,8 @@
 2. visibility.js https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API
 3. visibility.js https://stackoverflow.com/questions/260857/changing-website-favicon-dynamically
 4. visibility.js https://www.dreamstime.com/isolated-cute-sad-cat-emoji-vector-illustration-image225028210
+5. mylist.js https://www.youtube.com/watch?v=2IbRtjez6ag&t=255s&ab_channel=WebDevSimplified
+6. mylist.js https://www.youtube.com/watch?v=9Bvt6BFf6_U&list=PLXyo-7ps7RUG9an-ko_ktfMDWSaTwlYQD&index=6&t=2011s&ab_channel=AsishGeorgeTech
 
 ## EJS
 1. detail.ejs, header.ejs https://stackoverflow.com/questions/1026069/how-do-i-make-the-first-letter-of-a-string-uppercase-in-javascript
