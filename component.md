@@ -115,6 +115,8 @@ Het design is een donker thema. Zo kom je beter in de sfeer van series kijken. D
 
 De progressive enhancement die ik gebruik in mijn applicatie voor de Third party Api is dat de Api covers ophaalt van de kdrama’s. Api haal je op met JS. Als de JS uit is, dan worden basic plaatjes getoond. Het plaatje wat wordt getoond is een sad cartoon cat. 
 
-Voor de Web Api heb ik…
+Voor de Web Api heb ik dat er een mooi effect komt door de Intersection operator wanneer je de lijst van kdrama’s wilt zien. En als de JS uit staat zie je in 1 keer alle kdrama’s. 
 
 ## How is browser support? Does the feature work in all browsers?
+
+Ik heb de fallbacks getest in Chrome, Safari en Firefox. Bij al de 3 browsers doen zij het. Alleen bij Safari laat hij niet de favicons zien. Bij Firefox, als je op knop klikt: Doe JS uit, laat hij meteen de resultaten zien. Bij Safari en Chrome moet je nog de pagine opnieuw opstarten. 
