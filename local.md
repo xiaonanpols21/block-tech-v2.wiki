@@ -35,7 +35,7 @@ Hier is een [lijst](https://www.tabnine.com/blog/top-vscode-extensions/?utm_term
 - Todo highlight
     - Het hightlight je tekst met een velle kleur
 
-Ik heb prettier geïnstalleerd om mijn code netjes te maken. Wanneer ik de shortcode intypte zag ik weinig verschil komen in m’n ejs en css files. Ik ben zelf al van netjes. 
+Ik heb prettier geïnstalleerd om mijn code netjes te maken. Wanneer ik mijn werk inlever zal ik bij al mijn files langs gaan met Prettier. Maar sommige dingen van Prettier vind ik minder netjes. Dat is bijvoorbeeld als een variable bestaat uit meerdere andere variable dat ze die dan onder elkaar gaan doen. Ik vind het mooier om het op 1 regel te doen.
 
 ## Did you tweak your settings.json in your code editor do enable / disable features?
 
