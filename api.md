@@ -6,10 +6,13 @@ Ik ging het hele lijstje af van MDN en heb deze toegevoegd omdat ik ze interessa
 
 - [Page visibility](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API)
 - [Intersection observer](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
+- [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
 
 Page visibility om user terug te lokken naar de pagina. 
 
 Intersection observer om te zien of een element in het scherm is om een animatie toe te voegen wanneer het element in of uit het beeld is. 
+
+Fetch om API data op te halen.
 
 ## What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?
 
@@ -33,6 +36,20 @@ Web API’s zitten tussen applicatie en de server. De client start een API aanro
 Page visibility: De API weet wanneer de gebruiker op de pagina is of niet. Als de gebruiker dat niet is, zal de titel van de pagina veranderen. 
 
 Intersection observer: De API kijkt of een element op een pagina is en het kan ook zien of waar op de pagina en hoeveel % of het element op de pagina is. Zo kan je zeggen bijvoorbeeld: Als het element 50% op de pagina is doe dit. 
+
+Fetch: 
+
+```js
+
+fetch(url)
+    .then((response) => response.json())
+    .then((data) => {
+      showImg(data.results);
+    });
+
+```
+
+Ik gebruik hier Promise. Hier zijn er maar weinig dingen die de fetch moet ophalen na het ander. Op de server gebruik ik Anync Await. Daar gebeuren meerdere dingen tegelijk en dan hoef je alleen maar async en await voor het gene te schrijven.
 
 ## If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
 
