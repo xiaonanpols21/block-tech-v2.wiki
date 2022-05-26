@@ -80,6 +80,37 @@ function showImg(data) {
 
 Om de images te showen is er een functie. Data is van de Api en dat gaat in een foreach. In de imgEl worden alle img tags geselecteerd. Dan gaan de imgEl in een foreach voor alle kdramas die er zijn in de database. In de if wordt gedaan: Als de alt van de img gelijk is aan de naam van de kdrama van de database, laat dan de cover zien. Op deze manier worden de covers goed gelinkt met de juiste kdrama’s vanuit de database. 
 
+```js
+
+const cards = document.querySelectorAll(".card");
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      entry.target.classList.toggle("show", entry.isIntersecting);
+      //if (entry.isIntersecting) observer.unobserve(entry.target)
+    });
+  },
+  {
+    threshold: 0.3,
+  }
+);
+
+cards.forEach((card) => {
+  observer.observe(card);
+  card.classList.add("card-opacity");
+});
+
+```
+
+Const cards selecteert alle elementen die de class .card heeft. 
+
+Bij const observer maak je een nieuwe intersection observer. Intersection observer neemt een callback en het heft wat opties voor hoe je het wilt configureren. Belangrijk is callback want het werkt wanneer je iets observed en het verandert zijn intersection. 
+
+De entry zijn de dingen die in het scherm zijn of niet. In de foreach doe je dat elke .card element de class show krijgt als het op het scherm is. De line die eruit is gecomment doe je dat als het element al op scherm is dat Treshold is om te spelen met de animatie. Als je 1 doet dan heb je een soort lange animatie. Dan is de afstand van de rije groter dan wanneer je 0.3 doet. Ik vond 1 te groot en ook nog 0.5 waardoor ik 0.3 deed. 
+
+In de cards.foreach doe je dat hij naar alle cards moet luisteren voor de animatie. En dan doe ik ook nog dat alle kaarten card-opacity moet hebben zodat de kaarten wanneer er geen JS is zichtbaar zijn voor de gebruiker. 
+
+
 ### Visibility.js
 
 ``` js
