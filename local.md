@@ -34,6 +34,10 @@ Hier is een [lijst](https://www.tabnine.com/blog/top-vscode-extensions/?utm_term
     - Voor linting en formatting
 - Todo highlight
     - Het hightlight je tekst met een velle kleur
+- ES Lint
+    - Errors in VSC zien ipv de terminol. Maar ik snap niet waarom ik errors krijg in server.js want zonder die code kan ik niks. En error bij profile.js is om het te tonen in de html maar krijg error
+
+
 
 Ik heb prettier geïnstalleerd om mijn code netjes te maken. Wanneer ik mijn werk inlever zal ik bij al mijn files langs gaan met Prettier. Maar sommige dingen van Prettier vind ik minder netjes. Dat is bijvoorbeeld als een variable bestaat uit meerdere andere variable dat ze die dan onder elkaar gaan doen. Ik vind het mooier om het op 1 regel te doen.
 
