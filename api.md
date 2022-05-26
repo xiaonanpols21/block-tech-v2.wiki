@@ -2,39 +2,14 @@
 
 ## What web API's did you find that could be implemented in your project?
 
-Ik heb de volgende web API’s onderzocht:
-
-- [Geolocation](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_APIhttps://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API/Using_the_Geolocation_API#examples)
-- [Page visibility](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API)
-- [Coockie](https://developer.mozilla.org/en-US/docs/Glossary/Cookie)
-- [Storage](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API)
-- [Screen wake lock](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Wake_Lock_API)
-- [CSS paint](https://developer.mozilla.org/en-US/docs/Web/API/CSS_Painting_API)
-- [File system access](https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API)
-- [Drag en drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
-- [Performance timeline](https://developer.mozilla.org/en-US/docs/Web/API/Performance_Timeline)
-- [Permission](https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API)
-- [Picture in picture](https://developer.mozilla.org/en-US/docs/Web/API/Picture-in-Picture_API)
-- [Screen capture](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Capture_API)
-- [Screen orientation](https://developer.mozilla.org/en-US/docs/Web/API/ScreenOrientation)
-- [Web animation](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API)
-- [Web midi](https://developer.mozilla.org/en-US/docs/Web/API/Web_MIDI_API)
-- [Window control overlay](https://developer.mozilla.org/en-US/docs/Web/API/Window_Controls_Overlay_API)
-- [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
-
 Ik ging het hele lijstje af van MDN en heb deze toegevoegd omdat ik ze interessant vond om nog in de toekomst wellicht te gebruiken. 
 
-- [Geolocation](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_APIhttps://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API/Using_the_Geolocation_API#examples)
 - [Page visibility](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API)
-- [Coockie](https://developer.mozilla.org/en-US/docs/Glossary/Cookie)
+- [Intersection observer](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
 
-Ik kies voor de bovenstaande API’s.
+Page visibility om user terug te lokken naar de pagina. 
 
-Geolocatie voor de user zijn locatie om te gebruiken in de form.
-
-Page visibility om slider niet automatisch te laten sliden als user op andere pagina is en om user terug te lokken naar de pagina. 
-
-Coockies zodat gebruikers keuze gebruikt kunnen worden voor dergelijke maar ik weet nog niet zeker.
+Intersection observer om te zien of een element in het scherm is om een animatie toe te voegen wanneer het element in of uit het beeld is. 
 
 ## What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?
 
@@ -55,9 +30,9 @@ De API had gelukkig de perfecte data waar ik naar op zoek was. Ik was bang om he
 
 Web API’s zitten tussen applicatie en de server. De client start een API aanroep. Dan weet de applicatie dat hij iets moet doen. Dat doet hij met een API. Het aanroepen van een API is een request. 
 
-Geolocation: De gebruiker komt op de site en er komt een pop-up of de API de locatie mag weten van de gebruiker. Gebruikt hoeft alleen maar ja of nee te klikken. 
-
 Page visibility: De API weet wanneer de gebruiker op de pagina is of niet. Als de gebruiker dat niet is, zal de titel van de pagina veranderen. 
+
+Intersection observer: De API kijkt of een element op een pagina is en het kan ook zien of waar op de pagina en hoeveel % of het element op de pagina is. Zo kan je zeggen bijvoorbeeld: Als het element 50% op de pagina is doe dit. 
 
 ## If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
 
@@ -78,4 +53,5 @@ const searchURL = BASE_URL + '/search/tv?'+API_KEY;
 Door het begrijpen hoe TMDB werkt heb ik 2 You-Tube video’s gekeken. [Steve Griffith](https://www.youtube.com/watch?v=bpHtxx_wmqw&list=PLXyo-7ps7RUG9an-ko_ktfMDWSaTwlYQD&index=5&t=5s&ab_channel=SteveGriffith-Prof3ssorSt3v3) en [Asish George Tech](https://www.youtube.com/watch?v=9Bvt6BFf6_U&list=PLXyo-7ps7RUG9an-ko_ktfMDWSaTwlYQD&index=6&t=234s&ab_channel=AsishGeorgeTech). Door Asiash George zijn video heb ik kunnen zien dat wat ik wil kan met TMDB waardoor ik het volgende heb kunnen maken: 
 
 ![TMDB tutorial](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/tmdb-api.png)
+
 
