@@ -32,7 +32,7 @@ They provide a frictionless developer experience to take care of the hard things
 
 **Mijn keuze**
 
-Ik kies voor Heroku omdat 
+Ik kies voor Heroku omdat Robbert een tutorial gaf over hoe je Heroku gebruikt. Hij raadde het ook aan. De huisstijl is paars. Dat is een leuke kleur. Want paars is kleur van BTS Army. 
 
 ## What did you need to set-up or configurate to get your web app up and running?
 
