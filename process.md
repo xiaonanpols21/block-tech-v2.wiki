@@ -32,4 +32,26 @@ Sonja liet een tutorial zien van hoe je connect met MongoDB. Mongoos werd er af 
 
 Ik ging met Danny praten over de Api en progressive enhancement en moet dingen anders doen dan die ik al deed. Ik zal de punten meenemen en verbeteren. Wel grappig dat bij de afgelopen paar front-end lessen gepraat wordt over het leven. Vond het wel interessante info allemaal. 
 
+## Week 5
 
+Bij project werd er gekeken naar het beoordelingsformulier voor de A1 en kregen we feedback op ons project.
+
+Sonja hielp mij met het toevoegen van kdrama’s aan je lijstje. Dat was gelukt. Toen was het volgende om het hartje roze te maken als je erop had geklikt. Dat lukte niet. 
+
+Ik ging met het hartjes probleem naar Danny. Die kwam er niet uit. Maar het probleem was opgelost toen ik het vroeg aan mijn stagebegeleider. Hij had vroeger ook CMD gedaan. 
+
+IPV
+
+``` js
+
+ <% if(user.mylist.includes((kdrama._id))) {%>
+
+```
+
+Dit
+
+``` js
+
+ <% if(user.mylist.includes(String(kdrama._id))) {%>
+
+```
