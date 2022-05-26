@@ -19,8 +19,9 @@ Facebook: mag ik ww opslaan?
 
 ## My progressive enhancement
 
-![My enhancement](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/enhancement.jpg)
+![My enhancement](https://github.com/xiaonanpols21/block-tech-v2/blob/main/public/img-wiki/progressive-enhancement.jpg)
 
-1. Met de people waar je een match mee bent had ik bedacht om het te doen in een card slider. Je hebt knopjes om te navigeren met een scrollsnap. Als dat er niet is, kan je gewoon normaal sliden zonder de knopjes. En als dat er niet is, dan worden de mensen van boven naar beneden getoond. 
-2. Met een recommendation list worden de eerste kdrama’s gezien op basis van wat je allemaal hebt toegevoegd. Dan kan je ook nog filteren. En anders worden zij gezien op alfabet of top 100 als dat kan. 
-3. Je hoeft niet handmatig je locatie in te voeren. Dat doet de API zelf. En als dat er niet is, moet je wel zelf je locatie invoeren. 
+De progressive enhancement die ik gebruik in mijn applicatie voor de Third party Api is dat de Api covers ophaalt van de kdrama’s. Api haal je op met JS. Als de JS uit is, dan worden basic plaatjes getoond. Het plaatje wat wordt getoond is een sad cartoon cat. 
+
+Voor de Web Api heb ik dat er een mooi effect komt door de Intersection operator wanneer je de lijst van kdrama’s wilt zien. En als de JS uit staat zie je in 1 keer alle kdrama’s. 
+
