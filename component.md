@@ -6,7 +6,7 @@
 
 ```js
 
-// Code komt ook bij mylist.js
+// Code komt ook bij mylist.js en profile.js
 // Data aanvragen
 const api_key = 'api_key=c9c582007e770d9564a6499f6e364a2a';
 const base_url = 'https://api.themoviedb.org/3';
@@ -61,6 +61,7 @@ showImg(getKdrama, '.detail-img')
 
 ```js
 
+// Deze code komt ook voor bij profile.js
 // Covers showen in de HTML
 function showImg(data) {
   data.forEach((poster, index) => {
@@ -133,6 +134,10 @@ document.addEventListener("visibilitychange", function () {
 document is een true of false. Bijvoorbeeld: als true, dan gaat de visibility beginnen. Met false niet. let link moet worden gelinkt aan de link rel icon, anders kan de href niet weten wat hij moet veranderen. 
 
 In de addeventListener wordt er een anonieme functie gemaakt. Als de status van de document hidden is (dus als de gebruiker een andere pagina open heeft staan) verandert de titel en verandert het plaatje naar zieligheid en anders wordt de gewone titel getoond en het logo laten zien. 
+
+### Profile.js
+
+Zie stukje van detail.js en mylist.js
 
 ## What features of ES6 are you using? 
 
