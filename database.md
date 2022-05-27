@@ -127,7 +127,8 @@ app.post("/profile/:userId/:slug", async (req, res) => {
 
 ```
 
-
+* Hier wordt de serie van de user uit zijn lijst gehaald wanner de user op het hartje klikt van de kdrama. 
+* Bij de filteredlist wordt er gefilterd op de kdrama’s die je wilt verwijderen zodat de normale gelikte series blijven staan in de lijst. Op die manier wordt alleen de geklikte kdrama verwijdert van de lijst. Er wordt dan gefilterd op de id van de kdrama. 
 
 ```js
 
