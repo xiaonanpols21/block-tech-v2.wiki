@@ -34,6 +34,8 @@ They provide a frictionless developer experience to take care of the hard things
 
 Ik kies voor Heroku omdat Robbert een tutorial gaf over hoe je Heroku gebruikt. Hij raadde het ook aan. De huisstijl is paars. Dat is een leuke kleur. Want paars is kleur van BTS Army. 
 
+[Start application](https://chingu-21.herokuapp.com/)
+
 ## What did you need to set-up or configurate to get your web app up and running?
 
 Voor Heroku moet je eerst als gebruikelijk een account aanmaken, daarna moet je een app toevoegen om te beginnen. Dan moet je Authenticator downloaden om inloggen te versterken. Heroku CLI moet ook nog geïnstalleerd worden. Dan als je een app heb toegevoegd, kan je hem koppelen met Github. Dat kan niet meer met de visuele knop. Het moet via de [terminol.](https://stackoverflow.com/questions/71892543/heroku-and-github-items-could-not-be-retrieved-internal-server-error/71895325#71895325)
