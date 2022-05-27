@@ -114,37 +114,27 @@ app.post("/mylist/:userId/:slug", async (req, res) => {
 
 ```js
 
-app.get("/profile/:userId/:slug", async (req, res) => {
-  console.log("GET: /profile/:userId/:slug");
+app.post("/profile/:userId/:slug", async (req, res) => {
   const query = {_id: ObjectId(req.params.userId)};
-  const kdramaId = {_id: ObjectId(req.body.mylist)};
   const user = await db.collection("users").findOne(query);
-  console.log(user);
-  const tmdb = await db.collection("tmdb").find({},{}).toArray();
-  const userkdrama = tmdb.filter(kdrama => user.mylist.includes(kdrama._id))
-  console.log(userkdrama);
-/*
-  gegevens van kdraam ophale
-loop find one
-ingewikkelde qyery met list
-*/
-  res.render("pages/profile", {
-    user,
-    tmdb,
-    userkdrama
-  });
+  const filteredList = user.mylist.filter(kdrama => kdrama !== req.body.kdramaId)
+  const updateQuery = { $set: { mylist: filteredList } }
+  await db.collection('users').updateOne(query, updateQuery)
+
+  const url = `/profile/${req.params.userId}/${req.params.slug}`;
+  res.redirect(url);
 });
 
 ```
 
+
+
 ```js
 
-app.get("/kdrama/:kdramaid/:slug/:userId/:slug", async (req, res) => {
-  console.log("GET: /kdrama/:kdramaId/:slug");
+app.get("/kdrama/:kdramaId/:slug/:userId/:slug", async (req, res) => {
   const query = {_id: ObjectId(req.params.userId)};
   const kdramaId = {_id: ObjectId(req.params.kdramaId)};
   const user = await db.collection("users").findOne(query);
-  console.log(user);
   const tmdb = await db.collection("tmdb").findOne(kdramaId);
 
   res.render("pages/detail", {
@@ -155,16 +145,15 @@ app.get("/kdrama/:kdramaid/:slug/:userId/:slug", async (req, res) => {
 
 ```
 
-* Als de gebruiker op een cover klikt, komt hij op de detail pagina. In de url wordt de id van kdrama en slug gezien. Daarna de id en slug van user zodat hij dan terug kan navigeren naar zijn eigen profile op de mylist.ejs file. 
-* Hier wordt bij de variable user en tmdb een findOne gebruikt omdat hij maar 1 user wilt en 1 kdrama. 
+* Als de gebruiker naar een kdrama pagina wilt gaan om meer info te weten over de kdrama dan wordt er 1 kdrama opgehaald. Daarom findOne. 
+* De id van user en slug wordt achter de url geplaatst omdat de pagina nog gelinkt is aan de user zijn profiel. Daarom wordt de id van de user en slug ook opgehaald. Zo kan de gebruiker terug navigeren naar de vorige pagina wat zijn eigen account is met alle kdrama’s. 
 
 ```js
 
 // 404
-app.use(function (req, res) {
+app.use( async (req, res) => {
   console.error("Error 404: page nog found");
-  const kdramaId = {_id: ObjectId(req.params.kdramaId)};
-  const tmdb = db.collection("tmdb").findOne(kdramaId);
+  const tmdb = await db.collection("tmdb").find({},{}).toArray();
 
   res.status(404).render("pages/404", {
     tmdb
@@ -172,6 +161,8 @@ app.use(function (req, res) {
 });
 
 ```
+
+* Hier wordt de 404 pagina laten zien waarbij de kdrama’s wordt opgehaald. Nu wil ik alle kdrama’s ophalen en in de ejs zeg ik dat hij nu de eerste moet pakken. Ik doe niet findOne omdat hij niet een specifieke moet pakken. 
 
 ```js
 
@@ -216,5 +207,3 @@ app.listen(port, () => {
 ## Did you use multiple collections?
 
 Ja ik gebruik tmdb en users. In tmdb worden de 20 kdrama’s opgeslagen. In users worden er 3 gebruikers opgeslagen. 
-
-It can be helpful to visualize the database with diagrams or screenshots of your cluster.
