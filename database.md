@@ -17,13 +17,10 @@
 // NPM packages
 const express = require("express");
 
-const slug = require("slug");
-const arrayify = require("array-back");
 const dotenv = require("dotenv").config();
-const { MongoClient } = require("mongodb");
-const { ObjectId } = require("mongodb");
 
-const { set } = require("lodash");
+const { MongoClient } = require("mongodb");
+const { ObjectId } =   require("mongodb");
 
 // Site laten werken
 const app = express();
@@ -36,8 +33,6 @@ let db = null;
 Alle NPM packages worden required aan de server.js
 
 * Express is een flexibele Node.js web applicatie framework. Het heeft veel features
-* Slug is voor de naam van user of kdrama in de url te zetten
-* Arryify is dat je .toArray kan doen
 * Dotenv is voor de .end file
 * Mongoclient en objectid is om special fields te pakken van mongo
 * App = express is om die package te laten werken
