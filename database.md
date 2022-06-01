@@ -33,7 +33,7 @@ let db = null;
 Alle NPM packages worden required aan de server.js
 
 * Express is een flexibele Node.js web applicatie framework. Het heeft veel features
-* Dotenv is voor de .end file
+* Dotenv is voor de .env file
 * Mongoclient en objectid is om special fields te pakken van mongo
 * App = express is om die package te laten werken
 * Port is om localhost:3000 te doen. Hier wordt ook nog gedaan dat hij de localhost pakt van Heroku en anders 3000. 
